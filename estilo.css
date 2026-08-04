@@ -1,10 +1,14 @@
-*{
+ *{
    margin: 0;
    padding: 0;
 }
 
 .cabecalho {
     padding: 15px 25px;
+display: flex
+justify-content; space-between
+align-items: center;
+ backgroud-color:blueviolet
 }
 
 .cartao{
@@ -15,3 +19,19 @@
 .cartao-imagem{
     width: 100;
 }
+
+body{
+   display: flex;
+   flex-direction: colun;
+   min-height: 100vh;
+   background-color: aliceblue;
+}
+ main {
+flex: 1;
+ }
+ .cabecalho-link{
+    color: brown;
+ }
+ h1{
+    color:aquamarine;
+ }
